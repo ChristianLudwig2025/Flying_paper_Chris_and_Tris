@@ -1,0 +1,25 @@
+% proposal.tex -- proposal for the BOP-HH call for proposals (Deutsche Bundesbank).
+% Shares preamble.tex, titlepage.tex and library.bib with the paper (main.tex).
+% The structure below is provisional until the Bundesbank confirms the call's format.
+\documentclass[11pt]{article}
+\input{preamble}
+
+\title{Proposal for the Bundesbank Online Panel Households (BOP-HH)\\[0.5em]
+  \large Working Title (Topic to Be Decided)}
+\input{titlepage}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\input{proposal/01_motivation}
+\input{proposal/02_design}
+\input{proposal/03_module}
+\input{proposal/04_power}
+\input{proposal/05_analysis}
+\input{proposal/06_timeline}
+
+\nocite{*} % remove once the text cites its sources
+\bibliography{library}
+
+\end{document}

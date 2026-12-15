@@ -1,0 +1,58 @@
+# Ignore everything by default: deny-all + whitelist (same rule as the ESG and Barrage Signal repos).
+#
+# WHY: this project works with BOP-HH Scientific Use Files. The usage agreement forbids passing
+# the microdata to third parties, and GitHub is a third party. An extension blacklist fails OPEN
+# on any format nobody listed. A deny-all fails CLOSED, but SILENTLY: plain `git status` never
+# shows an ignored file. After any whitelist edit, run
+#     git status --porcelain -uall --ignored=matching
+# and check that every source file you expect is NOT marked "!!".
+*
+
+# Files at the root
+!.gitignore
+!.env.example
+!CLAUDE.md
+!README.md
+!requirements.txt
+
+# Tracking and decision records
+!claude/
+!claude/**/
+!claude/**/*.md
+
+# Analysis source: the CODE only, never its inputs or outputs.
+# Microdata live OUTSIDE the repository (paths in .env, see CLAUDE.md).
+!Codes/
+!Codes/**/
+!Codes/**/*.py
+!Codes/**/*.md
+Codes/7_output/
+
+# Manuscript source. Overleaf is the LIVE channel, this is the git-side copy.
+!Latex-Dateien/
+!Latex-Dateien/**/
+!Latex-Dateien/**/*.tex
+!Latex-Dateien/**/*.bib
+!Latex-Dateien/figures/**/*.pdf
+
+# Never, under any whitelist above (these lines come last, so they win)
+.env
+.env.local
+desktop.ini
+**/__pycache__/
+*.pyc
+*.dta
+*.sav
+*.sas7bdat
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.rds
+*.RData
+*.zip
+*.7z

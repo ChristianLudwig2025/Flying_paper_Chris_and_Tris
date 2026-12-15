@@ -1,0 +1,32 @@
+% preamble.tex -- packages and custom commands only (shared by main.tex and proposal.tex)
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}                  % before fontenc
+\usepackage[T1]{fontenc}
+\input{glyphtounicode}
+\pdfgentounicode=1                    % umlauts copy correctly out of the PDF
+\usepackage{newtxtext,newtxmath}
+\usepackage[ngerman,english]{babel}   % main language English; \foreignlanguage{ngerman}{...} for questionnaire wording
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\usepackage{microtype}
+
+% tables and figures
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{adjustbox}
+\usepackage{caption}
+\captionsetup[table]{position=above}
+\usepackage{graphicx}
+\graphicspath{{figures/}}
+
+% references and links
+\usepackage[round,authoryear]{natbib}
+\bibliographystyle{apalike}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% appendix tables numbered A1, A2, ...
+\newcommand{\appendixtables}{%
+  \setcounter{table}{0}%
+  \renewcommand{\thetable}{A\arabic{table}}}
