@@ -20,6 +20,7 @@
 
 ## Repo admin
 
-- [ ] Tristan as collaborator on GitHub (Settings > Collaborators) and on Overleaf (Share).
+- [x] Tristan as collaborator on GitHub and Overleaf (invited 15.12.2026).
 - [ ] Tristan: set up `.env` with his SUF path (see README).
-- [ ] Fill in Tristan's affiliation and e-mail in `titlepage.tex` (marked VERIFY).
+- [x] Tristan's chair in `titlepage.tex` (from his JLU staff page, 15.12.2026).
+- [ ] Tristan's address and e-mail in `titlepage.tex` (not on the staff page, marked VERIFY).
