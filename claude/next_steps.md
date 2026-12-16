@@ -3,8 +3,9 @@
 ## State 15.12.2026
 
 - Repository and Overleaf project set up (skeleton only: no data, no analysis yet).
-- Four candidate topics with feasibility and risks: `ideas_rct_2026-12.md`. Recommendation: A
-  (Altersvorsorgedepot launch 2027).
+- Eight candidate topics with feasibility and risks: `ideas_rct_2026-12.md` (A to D from
+  07.12., E to H added 16.12.). Recommendation: A (Altersvorsorgedepot launch 2027) and E
+  (emergency cash), F (Klimageld label) as alternative.
 
 ## Open, in this order
 
@@ -13,7 +14,8 @@
    - sample size per wave and the panel rotation (are respondents re-interviewed in t+1, t+2?)
    - is a detailed occupation code available (needed for idea B)?
    - is the interview date in the SUF given by day?
-2. **Choose the topic** (Christian and Tristan): two of the four ideas.
+2. **Choose the topic** (Christian and Tristan): two of the eight ideas. Ask the Bundesbank
+   whether two separate proposals are allowed.
 3. For each chosen idea, a full design: questionnaire module (German wording plus English
    translation), power simulation, analysis plan (`analysis_plan.md`). Then write
    `proposal.tex`.

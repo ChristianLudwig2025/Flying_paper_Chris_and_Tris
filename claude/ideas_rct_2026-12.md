@@ -1,4 +1,4 @@
-# RCT-Ideen für den BOP-HH-Call (Stand 07.12.2026)
+# RCT-Ideen für den BOP-HH-Call (Stand 07.12.2026, Ideen E bis H ergänzt am 16.12.2026)
 
 Grundlage: die Ideendokumente v1 bis v3 und die Designnotizen in `Tristan Paper/04_Ideas/`,
 der Katalog aller bisherigen BOP-HH-Experimente (`Tristan Paper/00_Archiv/catalog/`) und
@@ -84,15 +84,93 @@ neu, und zählen angegebene Absichten statt echtem Verhalten?
   die Konfliktdauer im Consumer Expectations Survey der EZB, Hoffmann et al. (JME 2023) testen
   Kommunikation gegen das Überspringen auf die Erwartungen, W76 hatte schon ein Iran-Modul.
 
+## Weitere Ideen (16.12.2026)
+
+Ausgewählt danach, wie nah sie am Auftrag der Bundesbank liegen, weil das bei der Auswahl im
+Call zählen dürfte.
+
+### E. Notgroschen in bar (passt am besten zur Bundesbank)
+
+- **Anlass:** Die EZB empfiehlt seit ihrer Studie "Keep calm and carry cash" (September 2025),
+  70 bis 100 Euro pro Person für 72 Stunden ohne Kartenzahlung zu Hause zu haben. Ähnlich die
+  Niederlande (Mai 2025), Österreich und Finnland.
+- **Frage:** Bewegt eine offizielle Empfehlung die Bargeldhaltung anders als der Hinweis auf
+  ein konkretes Risiko? Und hat sie einen Nebeneffekt: sinkt das Vertrauen in Banken und
+  digitales Bezahlen?
+- **Design:** (1) Empfehlung der EZB, (2) konkretes Ausfallrisiko (z. B. Stromausfall in
+  Spanien und Portugal, April 2025), (3) neutrale Kontrolle.
+- **Outcomes:** gewünschter Bargeldbestand zu Hause in Euro, Absicht abzuheben, Vertrauen in
+  Banken und digitales Bezahlen. In t+1: "Haben Sie Bargeld zurückgelegt?"
+- **Warum die Bundesbank:** Bargeld ist ihr Kerngeschäft. Vorsorgliche Bargeldnachfrage
+  betrifft die Planung der Banknoten und die Finanzstabilität.
+- **Risiken:** Die Bargeldabteilung der Bundesbank forscht selbst dazu. W47 hatte schon ein
+  Szenario mit mehrtägigem Stromausfall (andere Outcomes).
+
+### F. "Klimageld" als Etikett und die Konsumneigung
+
+- **Anlass:** Der CO2-Preis für Gebäude und Verkehr (ETS2) startet 2028. Ein Klimageld wurde
+  angekündigt, aber nie umgesetzt.
+- **Frage:** Wird derselbe Betrag anders ausgegeben, je nachdem, wie er heißt? Nach Lehrbuch
+  spielt das Etikett keine Rolle. Beatty et al. zeigen für das britische Winter Fuel Payment
+  einen starken Etiketteneffekt bei echtem Verhalten.
+- **Design:** hypothetischer Betrag, zufällig benannt als "Klimageld", "Entlastungsbetrag" oder
+  ohne Namen.
+- **Outcomes:** ausgegebener Anteil (Konsumneigung), Anteil für Energie, Absicht zu
+  energetischen Investitionen, Zustimmung zum CO2-Preis.
+- **Warum die Bundesbank:** Wirkung von Fiskalpolitik auf den Konsum. Die Bundesbank hat in W73
+  selbst die Konsumneigung abgefragt.
+- **Stärke:** sehr saubere Identifikation, weil nur der Name variiert. Ein Survey-Experiment
+  mit genau diesem Etikett wurde in der Recherche nicht gefunden.
+- **Risiken:** hypothetische Beträge, mögliche Überschneidung mit dem Team hinter W73.
+
+### G. Aktivrente und Arbeiten im Rentenalter
+
+- **Anlass:** Seit 01.01.2026 bleiben bis zu 2.000 Euro im Monat steuerfrei, wenn man nach dem
+  gesetzlichen Rentenalter weiterarbeitet.
+- **Frage:** Ändert die Information darüber das geplante Rentenalter?
+- **Vorbild:** Liebman & Luttmer (AEJ: Economic Policy 2015): Information zur
+  Rentenversicherung erhöhte die Erwerbsbeteiligung älterer Beschäftigter ein Jahr später um
+  4 Prozentpunkte.
+- **Design:** zwei Arme (Aktivrente mit Rechenbeispiel vs. neutrale Rentenpräsentation), nur
+  Erwerbstätige.
+- **Outcomes:** geplantes Rentenalter, geplante Arbeit nach dem Rentenalter, Sparabsicht.
+- **Warum die Bundesbank:** Arbeitsangebot und Demografie bestimmen das Produktionspotenzial,
+  aber weniger Kernthema als E und H.
+- **Risiken:** Power (nur Erwerbstätige, Gruppe kurz vor der Rente klein), für Jüngere sind
+  die Pläne weit weg.
+
+### H. Druck auf die Fed und das Vertrauen in die EZB
+
+- **Frage:** Schwächt der politische Druck auf die Fed das Vertrauen deutscher Haushalte in die
+  EZB und die Verankerung der langfristigen Inflationserwartungen? Schützt Information über die
+  rechtlich garantierte Unabhängigkeit der EZB davor?
+- **Design:** (1) Druck auf die Fed, (2) dasselbe plus Unabhängigkeit der EZB, (3) Kontrolle.
+- **Warum die Bundesbank:** Unabhängigkeit ist ihr Kernthema.
+- **Konkurrenz:** Kuang/Weber/Xie (USA, Polarisierung). Niederländisches RCT (JEBO 2026):
+  Information über die Unabhängigkeit der EZB erhöht das Vertrauen, bewegt die
+  Inflationserwartungen aber nicht. Der Spillover von der Fed auf die EZB ist ungetestet.
+- **Risiken:** Text über die US-Regierung könnte der Bundesbank zu heikel sein, die Lage kann
+  sich bis zur Feldphase ändern, das niederländische Ergebnis spricht für kleine Effekte.
+
 **Nicht empfohlen:** Digitaler Euro, Einlagensicherung (viele Bundesbank-eigene Module:
 W40, W50, W52, W67, W68).
 
-| | Neuheit | Umsetzbarkeit | Aktualität | Hauptrisiko |
+## Alle acht Ideen im Vergleich
+
+| Idee | Passt zur Bundesbank | Neuheit | Identifikation | Hauptrisiko |
 |---|---|---|---|---|
-| A Altersvorsorgedepot | mittel | hoch | sehr hoch (2027) | Timing des Calls, nur Absichten |
-| B KI-Risiko | hoch | mittel | sehr hoch | Berufscode, Abgrenzung zu W59 |
-| C Verteidigung/Infrastruktur | mittel | hoch | hoch | Nähe zu bestehenden Fiskal-RCTs |
-| D Ölschock/EZB | niedrig | hoch | hoch | Gorodnichenko et al., Hoffmann et al. |
+| A Altersvorsorgedepot | gut | mittel | gut | nur Absichten, Timing des Calls |
+| B KI-Risiko | mittel | hoch | gut | Berufscode fehlt evtl., Abgrenzung zu W59 |
+| C Verteidigung/Infrastruktur | gut | mittel | gut | Nähe zu bestehenden Fiskal-RCTs |
+| D Hormuz/EZB | gut | niedrig | gut | Gorodnichenko et al., Hoffmann et al. |
+| E Notgroschen in bar | sehr gut | hoch | gut, mit Nachmessung | Bundesbank-intern |
+| F Klimageld-Etikett | gut | hoch | sehr sauber | hypothetische Beträge |
+| G Aktivrente | mittel | mittel | gut | Power |
+| H Fed-Druck/EZB | sehr gut | mittel | gut | politisch heikel |
+
+**Empfehlung (16.12.2026):** A und E, F als Alternative. Wenn die Bundesbank es zulässt, zwei
+getrennte Anträge einreichen. Jedes Projekt bleibt ein Paper mit zwei Autoren. Ein sauber
+gepowertes, vorab registriertes RCT ist auch mit Null-Ergebnis publizierbar.
 
 ## Was für alle Ideen gilt
 
@@ -121,3 +199,17 @@ W40, W50, W52, W67, W68).
 - Huck/Schmidt/Weizsäcker: https://doi.org/10.2139/ssrn.2432045
 - ETS2 auf 2028 verschoben: https://www.cleanenergywire.org/news/germany-has-yet-decide-national-co2-price-2027-following-eu-scheme-delay
 - Bundesbank DP 14/2026: https://www.bundesbank.de/resource/blob/961172/936c8d74d970d4f997f990f1fbc6763e/472B63F073F071307366337C94F8C870/2026-05-06-dkp-14-data.pdf
+
+Ergänzt 16.12.2026 (Ideen E bis H):
+
+- EZB-Empfehlung 70 bis 100 Euro: https://www.connexionfrance.com/news/european-central-bank-recommends-keeping-70-100-in-cash-at-home/745745
+- ECB urges households to keep cash: https://www.ot.gr/2025/09/28/english-edition/ecb-urges-households-to-keep-cash-as-a-crisis-safeguard/
+- DNB zur Bargeld-Empfehlung: https://www.dnb.nl/en/general-news/news-2026/majority-of-consumers-aware-of-advice-on-cash-for-emergencies/
+- RTÉ-Analyse (Österreich, Finnland): https://rte.ie/brainstorm/2026/0102/1545488-cash-money-emergency-planning-electronic-payments-systems/
+- Beatty et al., Labeling beim Winter Fuel Payment: https://www.cormacodea.com/BBCO.pdf
+- Bundesregierung, Aktivrente: https://www.bundesregierung.de/breg-de/aktuelles/aktivrente-2389334
+- DRV, Aktivrente: https://www.deutsche-rentenversicherung.de/KnappschaftBahnSee/DE/Aktuelles/Meldungen/2026/2026_02_10_aktivrente.html
+- Liebman & Luttmer (NBER w17287): https://www.nber.org/papers/w17287.pdf
+- Liebman & Luttmer, AEJ: Economic Policy 2015: https://econpapers.repec.org/RePEc:aea:aejpol:v:7:y:2015:i:1:p:275-99
+- Kuang/Weber/Xie (NBER w33524): https://www.nber.org/system/files/working_papers/w33524/w33524.pdf
+- JEBO 2026, Wissen über Zentralbankunabhängigkeit: https://ideas.repec.org/a/eee/jeborg/v241y2026ics0167268125004469.html
