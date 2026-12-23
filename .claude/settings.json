@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(./analysis/study_1/pilot/1_raw_data/**)",
+      "Edit(./analysis/study_1/main/1_raw_data/**)",
+      "Read(./analysis/study_1/main/1_raw_data/**)",
+      "Read(./analysis/study_1/main/2_interim_data_steps/**)",
+      "Read(./analysis/study_1/main/3_clean_data/**)",
+      "Read(./analysis/study_1/main/7_objects/**)"
+    ]
+  }
+}

@@ -11,6 +11,19 @@ auch Working Papers.
 **Randbedingung:** Wir bekommen vermutlich nur eine BOP-HH-Welle, also kein eigenes
 Nachmessungsmodul in t+1.
 
+**Antworten von Christian (23.12.):**
+- **Autoren:** Christian, Tristan, F. Gärtner (Experimente), eventuell Moritz (Postdoc, hat
+  schon einen BOP-HH-Antrag durchgebracht und daraus veröffentlicht, arbeitet auch bei der
+  Bundesbank). Betrifft Punkt 3.
+- **Ablauf:** Vorschlag bis Februar 2027. Bei Annahme Ausarbeitung mit der Bundesbank, dann
+  ein Vertrag. Betrifft Punkt 6.
+- **Pilot:** in Tristans Übung, schnell zu entwerfen. Studierende haben kaum Immobilien und
+  wenig Vermögen, der Pilot testet also die Vignette (Verständnis, Länge, Richtung und Größe
+  des Effekts), nicht den Teil mit eigenem Vermögen. Betrifft Punkt 28.
+- **Vorbefund:** explorativ, nur ein Eigentümer-Dummy, Zusatzanalyse in einem anderen Paper.
+  Das RCT wird ein eigenes Paper. Punkte 1 und 2 sind damit weitgehend beantwortet. Eine
+  Effektgröße für die Fallzahl liefert erst der Pilot (Punkt 27).
+
 ---
 
 ## 1. Maßstab für „Unterschätzung“ (zuerst klären)
@@ -69,8 +82,9 @@ aus der Vignette.
 steht die Immobilie im Text. „Illiquide“ (Bewertung) testet die Vignette sauberer.
 
 **Vorschlag:** BOP-HH-Platz für das eigene Vermögen nutzen (nur dort echte Haushalte mit
-echten Immobilien und früheren Vermögensangaben). Vignette extern (Prolific oder
-kommerzielles Panel), möglichst vor dem Antrag als Pilot, der eine Effektgröße liefert.
+echten Immobilien und früheren Vermögensangaben). Vignette zuerst als Pilot in Tristans
+Übung (vor dem Antrag, liefert eine Effektgröße), später bei Bedarf extern (Prolific oder
+kommerzielles Panel) mit mehr Eigentümern.
 
 ## 3. Ablauf in einer Welle
 
@@ -130,8 +144,9 @@ extern alle fünf, gern zwei bis drei Vignetten pro Person.
 2. **Verhältnis zu Tristans bisheriger Arbeit:** Ist der Vorbefund schon Teil eines eigenen
    Papers, allein oder mit anderen? Wird das RCT ein eigenes Paper oder ein Teil davon? Davon
    hängt ab, wer Autor wird und was in welches Paper gehört (keine doppelte Verwertung).
-3. **Rollen und Autorschaft:** Autorenteam bleibt Christian und Tristan. Wer führt was
-   (Antrag, Fragebogen, Power, Auswertung, Text)?
+3. **Rollen und Autorschaft:** Autorenteam Christian, Tristan, F. Gärtner, eventuell Moritz.
+   Wer führt was (Antrag, Fragebogen, Power, Auswertung, Text)? Wer ist Ansprechpartner der
+   Bundesbank?
 4. **Betreuer:** Sind beide Lehrstühle mit einem lehrstuhlübergreifenden Projekt
    einverstanden?
 5. **Verhältnis zu A und E** in `ideas_rct_2026-12.md`: Ersatz oder zweiter Antrag?
@@ -194,8 +209,9 @@ extern alle fünf, gern zwei bis drei Vignetten pro Person.
 
 ### Pilot, Daten, Registrierung
 
-28. **Externer Pilot:** Wo, wie viele Eigentümer findet man dort (Quote nötig?), was kostet er,
-    vorab registrieren und im Antrag berichten?
+28. **Pilot in der Übung:** Termin (vor Februar), Zahl der Teilnehmenden, verfügbare Minuten,
+    online oder auf Papier, Einwilligung und Anonymität, vorab registrieren und im Antrag
+    berichten?
 29. **Moduldaten:** Brauchen wir beide einen eigenen Datenvertrag? Wer rechnet? (An Claude
     gehen weiter nur Aggregate.)
 30. **Replikation:** Journals verlangen Replikationspakete, die Mikrodaten dürfen wir nicht

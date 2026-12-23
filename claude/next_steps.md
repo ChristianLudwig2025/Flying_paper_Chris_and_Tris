@@ -1,52 +1,47 @@
 # Next steps
 
-## State 15.12.2026
+## Where we stand (23.12.2026)
 
-- Repository and Overleaf project set up (skeleton only: no data, no analysis yet).
-- Eight candidate topics with feasibility and risks: `ideas_rct_2026-12.md` (A to D from
-  07.12., E to H added 16.12.). Recommendation: A (Altersvorsorgedepot launch 2027) and E
-  (emergency cash), F (Klimageld label) as alternative.
+- Topic: Tristan's idea on perceived wealth and housing. Design discussion, criticisms and
+  open questions: `besprechung_vermoegenswahrnehmung.md`. The earlier evidence was
+  exploratory (an owner dummy in an additional analysis of another paper), so it gives no
+  effect size. The RCT becomes a paper of its own.
+- Authors: Christian, Tristan, F. Gärtner (experiments), possibly Moritz (postdoc, had a
+  BOP-HH proposal accepted and published from it, also works at the Bundesbank).
+- Bundesbank process: proposal by February 2027. If accepted, the module is worked out with
+  the Bundesbank, then a contract. We probably get one wave only.
+- Pilot: vignettes with students in Tristan's tutorial, to be designed quickly so the results
+  can go into the proposal.
+- Repository on the kit's layout since 23.12. (`decision_folder_structure.md`). No data yet.
+- Earlier topic candidates A to H: `ideas_rct_2026-12.md`.
 
-## State 23.12.2026
+## What the last session did
 
-- New candidate: Tristan's wealth-perception idea (housing wealth is underestimated).
-  Discussion agenda with design, criticisms and open questions:
-  `besprechung_vermoegenswahrnehmung.md`. First point to settle: the benchmark for
-  "underestimation".
-- We will probably get one wave only, so no own follow-up module in t+1.
+Discussion agenda written and extended, repository restructured on branch
+`cl/ordnerstruktur`, literature search on the idea started (notes go to `literature/`).
 
-## Open, in this order
+## What comes next
 
-0. **Meeting Christian and Tristan** on `besprechung_vermoegenswahrnehmung.md`, starting with
-   Tristan's existing evidence (data, variables, deciles of what, effect size).
-1. **Ask the Bundesbank** (bop-hh@bundesbank.de):
-   - deadline and format of the next call (is the 2026 call still open?), slot sizes, RCT rules
-   - sample size per wave and the panel rotation (are respondents re-interviewed in t+1, t+2?)
-   - is a detailed occupation code available (needed for idea B)?
-   - is the interview date in the SUF given by day?
-   - for the wealth-perception module: share of homeowners in the sample; can forsa draw
-     random continuous amounts, record open euro answers, and stratify on answers from
-     earlier waves?
-   - where does the module sit relative to the core wealth questions (CQ007A) in the same
-     wave, and who gets CQ007A in that wave?
-   - can module answers be linked to the same respondents' earlier and later waves (baseline
-     and a passive follow-up through the core questions)?
+1. **Literature notes** into `literature/`, closest papers checked for scoop risk.
+2. **Pilot design** (`analysis_plan.md` Part 1, questionnaire in `programming/pilot_uebung/`):
+   Tristan: tutorial dates, number of students, minutes available, online or on paper.
+3. **Meeting** on `besprechung_vermoegenswahrnehmung.md`, starting with the benchmark for
+   "underestimation".
+4. **Ask Moritz first** (he knows the process), then the Bundesbank (bop-hh@bundesbank.de):
+   - exact February deadline, proposal format and length, slot sizes, RCT rules
+   - sample size per wave, share of homeowners, panel rotation (re-interviews in t+1?)
+   - can forsa draw random continuous amounts, record open euro answers, and stratify on
+     answers from earlier waves?
+   - where does the module sit relative to the core wealth questions (CQ007A), and who gets
+     CQ007A in that wave?
+   - can module answers be linked to the same respondents' earlier and later waves?
    - is a real choice inside the questionnaire possible (e.g. a link to request information)?
-   - who handles ethics approval, and by when must the pre-registration be done?
-   - does the Bundesbank expect co-authorship by its staff on papers using a proposed module?
-   - how long from fieldwork to data delivery, and are module data delivered through the
-     RDSC like the SUF (separate contract)?
-   - what may we put in a journal replication package (code only, or data too)?
-   - are survey weights provided for module respondents?
-2. **Choose the topic** (Christian and Tristan): two of the eight ideas. Ask the Bundesbank
-   whether two separate proposals are allowed.
-3. For each chosen idea, a full design: questionnaire module (German wording plus English
-   translation), power simulation, analysis plan (`analysis_plan.md`). Then write
-   `proposal.tex`.
-
-## Repo admin
-
-- [x] Tristan as collaborator on GitHub and Overleaf (invited 15.12.2026).
-- [ ] Tristan: set up `.env` with his SUF path (see README).
-- [x] Tristan's chair in `titlepage.tex` (from his JLU staff page, 15.12.2026).
-- [ ] Tristan's address and e-mail in `titlepage.tex` (not on the staff page, marked VERIFY).
+   - ethics approval, and by when the pre-registration must be done
+   - co-authorship by Bundesbank staff, and can a Bundesbank employee be on a proposal?
+   - time from fieldwork to data delivery, separate data contract for module data?
+   - what may go into a journal replication package?
+   - survey weights for module respondents?
+   - (from the earlier topics) detailed occupation code, interview date by day in the SUF
+5. **Repository:** merge `cl/ordnerstruktur` into `main` (pull request), then Tristan clones
+   and runs `uv sync`. Tristan's address and e-mail for the title page are still missing
+   (title page is on Overleaf, marked VERIFY).

@@ -1,66 +1,120 @@
-# Flying Paper (BOP-HH RCT, Ludwig & Maier)
+# Flying Paper: perceived wealth and housing (BOP-HH survey experiment)
 
 **project-type:** academic-research
 **project-context:** work
 
 ## What this project is
 
-A randomized information experiment (survey RCT) that Christian Ludwig and Tristan Maier
-(JLU Giessen) plan to submit to the Bundesbank's call for proposals for the Bundesbank Online
-Panel - Households (BOP-HH). Goal: a causal result on a current topic, published in at least a
-B journal. State on 15.12.2026: choosing the topic (four candidates in
-`claude/ideas_rct_2026-12.md`) and clarifying deadline and format of the call with the
-Bundesbank (bop-hh@bundesbank.de).
+A survey experiment on whether households underestimate their wealth when much of it is
+housing (Tristan's idea). Main study: our own module in the Bundesbank Online Panel
+Households (BOP-HH), proposal due February 2027; if accepted, the module is worked out with
+the Bundesbank and a contract follows. Before that: a vignette pilot with students in
+Tristan's tutorial. Authors: Christian Ludwig, Tristan Maier (JLU Giessen), F. Gärtner
+(experiments), possibly a fourth (Moritz, postdoc with an accepted BOP-HH proposal). Goal: a
+causal result, at least a B journal. Current design discussion:
+`claude/besprechung_vermoegenswahrnehmung.md`. Earlier topic candidates:
+`claude/ideas_rct_2026-12.md`.
 
-## Where things live
+## Where things are
 
-| Arm | Location |
-|---|---|
-| Analysis code | `Codes/` (`0_setup`, then stages as they come, see `claude/pipeline_map.md`). Run everything with `python Codes/run_all.py` |
-| Settings and paths | `Codes/0_setup/config.py`. No absolute paths in scripts |
-| BOP-HH microdata | OUTSIDE the repo. `.env` names `BOPHH_SUF_DIR` (SUF as received, read only) and `BOPHH_WORK_DIR` (respondent-level data derived from it). Template: `.env.example` |
-| Public BOP-HH material | Project folder `Tristan Paper/`: questionnaire PDFs `questionnaire-<wave>-data.pdf`, wave and experiment catalog `00_Archiv/catalog/`, earlier idea notes `04_Ideas/` |
-| Generated tables and figures | `Latex-Dateien/tables/`, `Latex-Dateien/figures/` (written by scripts), then synced to the Overleaf clone |
-| Manuscript | Overleaf project `6b214edad4febe59eb8810ee` ("Flying_Paper_Chris_and_Tris") is the LIVE channel, cloned as the sibling folder `../overleaf_paper/`. `Latex-Dateien/` is the git-side copy |
-| GitHub | `ChristianLudwig2025/Flying_paper_Chris_and_Tris` (private) |
+- **Pipeline:** `analysis/`, one pipeline per study phase: `analysis/study_1/pilot/` (student
+  pilot) and `analysis/study_1/main/` (BOP-HH module). Run everything with
+  `uv run python analysis/Data_Analysis_Main_File_OPEN_ME_FIRST.py`; it calls each study's
+  `run_*.py`.
+- **Pilot raw data:** `analysis/study_1/pilot/1_raw_data/` holds the copy the scripts read,
+  read-only (locked in `.claude/settings.json`). The original: none yet. It will be the survey
+  tool's export, stored in a backed-up place still to be chosen (`claude/OPEN_ISSUES.md`).
+- **Main-study data: never in the project folder.** The original is the BOP-HH SUF as
+  delivered by the Bundesbank's research data centre (later also our module's data). Each
+  author names two folders outside the repository in `analysis/study_1/main/config_local.py`
+  (gitignored), which `0_shared/setup.py` requires and checks:
+
+  ```python
+  # analysis/study_1/main/config_local.py: this laptop only, never committed
+  suf_dir = "C:/path/to/SUF_Version_202602_v01"   # the SUF as received, read only
+  work_dir = "C:/path/to/bophh_work"              # holds 1_raw_data/, 2_interim_data_steps/, 3_clean_data/, 7_objects/
+  ```
+- **Experiment materials:** questionnaires and survey programming in `programming/pilot_uebung/`
+  and `programming/bophh_modul/` (what they produce goes to the raw-data places above).
+- **Literature:** notes as `.md` in `literature/`; PDFs stay out of git.
+- **Public BOP-HH material:** on Christian's PC in the folder that holds this repository
+  (`Tristan Paper/`): questionnaire PDFs `questionnaire-<wave>-data.pdf`, wave and experiment
+  catalog `00_Archiv/catalog/`, earlier idea notes `04_Ideas/`.
+- **Paper:** the Overleaf project `6b214edad4febe59eb8810ee` ("Flying_Paper_Chris_and_Tris")
+  is the document of record: `main.tex` (paper) and `proposal.tex` (BOP-HH proposal). Christian
+  has a git clone of it in the sibling folder `overleaf_paper/`. Tables and figures are
+  generated in `analysis/study_1/*/5_tables/` and `6_plots/` and copied into Overleaf's
+  `tables/` and `figures/`; never edit them there. The copy step is added with the first table
+  (`reference/overleaf_conventions.md` § 4).
+- **GitHub:** `ChristianLudwig2025/Flying_paper_Chris_and_Tris` (private).
 
 ## ⛔ BOP-HH microdata: never in this repository, never in Claude's context
 
 - The SUF usage agreement (`Tristan Paper/Certification_document_BOP-HH_v04.pdf`) forbids
   passing the data to third parties, with a penalty per breach. GitHub and Anthropic are third
   parties. This holds for the existing waves AND for the data of our own module.
-- Claude never reads, opens, lists or loads anything in `BOPHH_SUF_DIR` or `BOPHH_WORK_DIR`
-  (on Christian's PC the SUF is `Desktop/SUF_Version_202602_v01`), and never runs a script
-  that reads them, `run_all.py` included once it lists such a script. Workflow: Claude writes
-  the script, Christian or Tristan runs it, only aggregate output (N, means, regression tables)
+- Claude never reads, opens, lists or loads anything in `suf_dir` or `work_dir` (on
+  Christian's PC the SUF is `Desktop/SUF_Version_202602_v01`), and never runs a script that
+  reads them: nothing in `analysis/study_1/main/`, not `run_main.py`, and not the main file,
+  which calls `run_main.py`. Claude runs the pilot alone with
+  `uv run python analysis/study_1/pilot/run_pilot.py`. Workflow for the main study: Claude
+  writes the script, an author runs it, only aggregate output (N, means, regression tables)
   comes back.
-- Scripts that read microdata print and save aggregates only, never rows or respondent IDs.
-- `config.py` refuses a data path inside the repo. The `.gitignore` is deny-all + whitelist
-  and also blocks data formats by name. Do not "simplify" either.
+- Scripts that read microdata print and save aggregates only, never rows, respondent IDs, or
+  single respondents' values (no Min/Max columns).
+- `analysis/study_1/main/0_shared/setup.py` refuses a data folder inside the repository. The
+  `.gitignore` leaves everything out, lets in only hand-written kinds of file, and also blocks
+  data formats by name. Do not "simplify" either.
+- **Pilot data (students):** until the authors decide otherwise (`claude/OPEN_ISSUES.md`),
+  Claude does not open pilot data files directly. Pilot scripts print aggregates only. The
+  survey collects no names or student ID numbers.
 
 ## Manuscript rules
 
 - Two documents in one Overleaf project: `main.tex` (paper) and `proposal.tex` (BOP-HH
   proposal). In Overleaf, switch with Menu > Main document.
-- Overleaf is reached by git only: `git pull` in `../overleaf_paper/` before editing, never
+- Overleaf is reached by git only: `git pull` in `overleaf_paper/` before editing, never
   force-push. Never link the Overleaf project to GitHub with Overleaf's GitHub sync (ESG
-  lesson: the link cannot be removed and it creates a second repo).
-- After changing the paper in one place, copy the change to the other in the same session
-  (Overleaf clone and `Latex-Dateien/` must stay identical).
+  lesson: the link cannot be removed and it creates a second repository). No copy of the paper
+  in this repository.
+- Paper and proposal prose: no em-dashes and no semicolons.
 
 ## What to read, and when
 
-- Where we stand and what is next: `claude/next_steps.md`.
-- Decisions taken and why: `claude/decisions.md`.
-- Candidate RCT topics with feasibility and risks: `claude/ideas_rct_2026-12.md`.
+- Where we stand: `claude/next_steps.md`.
+- What is open: `claude/OPEN_ISSUES.md`. Read it when asked what is open, or before work on an
+  item in it.
+- What happened, and when: `claude/session_log.md`. Read it only when asked.
+- Why we decided something: `claude/decision_<topic>.md`. Read one when its topic comes up.
+- The analysis plan: `claude/analysis_plan.md`, and what we changed from it,
+  `claude/analysis_plan_deviations.md` (created with the first deviation). Read both before
+  analysis work.
 - Which script does what: `claude/pipeline_map.md`. Read it before adding or moving a script.
-- Which table or figure goes where: `claude/output_spec.md`. Read it before writing output code.
+- Which table or figure goes where in the paper: `claude/output_spec.md`. Read it before
+  writing output code.
+- The current design discussion: `claude/besprechung_vermoegenswahrnehmung.md`.
 
-## Conventions
+## Working together
 
-- Python, environment from `requirements.txt` (`uv venv && uv pip install -r requirements.txt`).
-- The analysis plan is written before any outcome data exist (`claude/analysis_plan.md`,
-  analysis-plan skill) and registered (AEA RCT Registry) before the module is fielded.
+- Code owners: not assigned yet; until then Christian owns all code. Claude edits only the
+  current user's code (the user is whoever `git config user.email` names). Changes to another
+  author's script go into `analysis/Claude_suggestions_<user's initials>.py` with target,
+  place and reason, for the owner to apply.
+- Branches: work on `<initials>/<topic>`; merge into `main` only through a pull request.
+- Packages: `uv add <package>`, then commit `pyproject.toml` and `uv.lock`. After pulling a
+  changed lock file: `uv sync`. One author updates packages at a time.
+- Handover: one `claude/next_steps.md` for now; once a second author works in the repository,
+  each author gets `claude/next_steps_<initials>.md`.
+- Decisions: `claude/decision_<topic>.md` (question, options, choice, why) for any choice
+  another author would need the reason for.
+- Say so at once when someone is about to install a package without updating the lock file,
+  commit directly to `main`, or edit another author's script or staging file.
+
+## Conventions for this project
+
+- Python 3.13 with uv (`pyproject.toml`, `uv.lock`).
+- The analysis plan is written before any outcome data exist (analysis-plan skill) and
+  registered before data collection: the pilot before it runs, the module (AEA RCT Registry)
+  before it is fielded.
 - Tables and figures are generated, never typed.
-- Paper and proposal prose: no em-dashes and no semicolons.
 - Questionnaire wording is German (as fielded), with an English translation for the proposal.
