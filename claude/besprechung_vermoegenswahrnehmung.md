@@ -8,6 +8,12 @@ Hinweise aus eigenen Analysen.
 die Zusammensetzung (Immobilie gegen Konto) variiert. Vor dem Antrag gründlicher prüfen,
 auch Working Papers.
 
+**Literatur (23.12.):** `literature/vermoegenswahrnehmung_immobilien.md`. Lücke bestätigt.
+Die nächsten Arbeiten variieren Vermögen gegen Schulden, nicht die Vermögensart. Wichtigster
+Fund: Die PHF hat 2017 die Selbsteinordnung in Dezile abgefragt, die Bundesbank fordert
+weitere Analysen. Den Immobilienanteil dort beobachtend auszuwerten, wäre die motivierende
+Tatsache für den Antrag und steckt das Feld ab.
+
 **Randbedingung:** Wir bekommen vermutlich nur eine BOP-HH-Welle, also kein eigenes
 Nachmessungsmodul in t+1.
 
@@ -36,7 +42,7 @@ Vergleichswert, entscheidet, was das Ergebnis bedeutet.
 | **a) Summe der eigenen Einzelposten** | Gesamtschätzung minus Summe aus Konto, Immobilie, Wertpapieren usw. derselben Person | trifft „vergessen“ direkt, eigenes Vermögen | Summen aus Einzelposten fallen in Umfragen generell höher aus, BOP-HH fragt in Klassen (grob) |
 | **b) Rang (Dezil)** | geschätztes Zehntel minus tatsächliches Zehntel in der Vermögensverteilung | anschaulich („die oberen 10 % halten sich für Mitte“), politisch relevant | mischt zwei Fehler: falsches eigenes Vermögen und falsches Bild der Verteilung; Randeffekt (siehe unten) |
 | **c) Vorgegebener Wert (Vignette)** | genannter Wert oder Rang minus der Wert, den wir festlegen | Wahrheit bekannt, Zusammensetzung zufällig | fiktiv, misst Bewertung, nicht Vergessen |
-| **d) Marktwert der Immobilie** | nicht in der BOP-HH verfügbar | | Eigentümer überschätzen den Wert ihrer Immobilie eher, wenn man direkt fragt (Boston Fed WP 25-13, vor Zitat prüfen) |
+| **d) Marktwert der Immobilie** | nicht in der BOP-HH verfügbar | | Eigentümer im Euroraum überschätzen den Wert im Mittel um etwa 9 %, in Deutschland um 3,2 % (Le Roux & Roma 2019, EZB WP 2328). Boston Fed WP 25-13: Fehleinschätzung in beide Richtungen |
 
 **Zu d):** Die Hypothese lautet also nicht „Eigentümer bewerten ihr Haus zu niedrig“. Sie
 lautet: Sie lassen es beim Gesamtvermögen weg oder schlagen es ab. Der Maßstab muss deshalb

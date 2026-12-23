@@ -22,9 +22,16 @@ Discussion agenda written and extended, repository restructured on branch
 
 ## What comes next
 
-1. **Literature notes** into `literature/`, closest papers checked for scoop risk.
-2. **Pilot design** (`analysis_plan.md` Part 1, questionnaire in `programming/pilot_uebung/`):
-   Tristan: tutorial dates, number of students, minutes available, online or on paper.
+1. **PHF, observational:** the PHF 2017 asked households to place themselves in the wealth
+   distribution (Bundesbank Monthly Report April 2019, box, verified). Check whether PHF 2021
+   and 2023 repeat it, clarify PHF access at the Bundesbank research data centre (ask Moritz),
+   then test whether the housing share predicts underestimating one's rank. Motivating fact
+   for the proposal, and it stakes the claim. Literature: `literature/vermoegenswahrnehmung_immobilien.md`.
+2. **Pilot:** first draft done (branch `cl/pilot-entwurf`): questionnaire and consent in
+   `programming/pilot_uebung/`, analysis plan Part 1, power simulation. Needed from Tristan:
+   tutorial date(s), number of students, minutes, online or paper and which survey tool,
+   study programmes, ethics vote needed? Then: align amounts with PHF 2023 deciles, take the
+   definition wording from BOP-HH question 712 (wave 7), register on AsPredicted, field.
 3. **Meeting** on `besprechung_vermoegenswahrnehmung.md`, starting with the benchmark for
    "underestimation".
 4. **Ask Moritz first** (he knows the process), then the Bundesbank (bop-hh@bundesbank.de):

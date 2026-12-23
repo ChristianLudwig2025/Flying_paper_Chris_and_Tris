@@ -18,4 +18,7 @@ New candidate topic: Tristan's idea on perceived wealth and housing. Discussion 
 the Bundesbank). Answers from Christian: authors now include F. Gärtner and possibly Moritz,
 proposal due February 2027, pilot in Tristan's tutorial, the earlier evidence was exploratory
 (owner dummy only). Repository restructured to the kit's layout
-(`decision_folder_structure.md`). Literature search on the idea started.
+(`decision_folder_structure.md`). Literature search on the idea started. First draft of the
+pilot (questionnaire, consent, analysis plan Part 1, power simulation) on branch
+`cl/pilot-entwurf`. Literature notes in `literature/vermoegenswahrnehmung_immobilien.md`: gap
+confirmed, PHF 2017 rank self-assessment found (Bundesbank box verified from the PDF text).
