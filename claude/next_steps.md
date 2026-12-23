@@ -33,6 +33,11 @@
      and a passive follow-up through the core questions)?
    - is a real choice inside the questionnaire possible (e.g. a link to request information)?
    - who handles ethics approval, and by when must the pre-registration be done?
+   - does the Bundesbank expect co-authorship by its staff on papers using a proposed module?
+   - how long from fieldwork to data delivery, and are module data delivered through the
+     RDSC like the SUF (separate contract)?
+   - what may we put in a journal replication package (code only, or data too)?
+   - are survey weights provided for module respondents?
 2. **Choose the topic** (Christian and Tristan): two of the eight ideas. Ask the Bundesbank
    whether two separate proposals are allowed.
 3. For each chosen idea, a full design: questionnaire module (German wording plus English
