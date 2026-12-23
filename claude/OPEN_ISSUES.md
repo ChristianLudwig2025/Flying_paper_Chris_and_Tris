@@ -27,3 +27,17 @@ team is fixed and the guide is in the repository root.
 ## Copy step to Overleaf
 Tables and figures reach Overleaf's `tables/` and `figures/` by a copy helper in setup
 (`reference/overleaf_conventions.md` § 4). Closed with the first real table.
+
+## PHF: access, usage agreement, smallest cell
+Does an author have the PHF scientific use file (W1-W5 version 1.0, Bundesbank research data
+centre)? What does its usage agreement say about publishing results and the smallest cell
+(`MIN_CELL = 20` in `analysis/study_2_phf/0_shared/phf_config.py` is a placeholder)? Closed
+when the SUF is on an author's laptop, `config_local.py` is written, and `MIN_CELL` follows
+the agreement.
+
+## PHF: variable names in the SUF version on the laptop
+The names in `phf_config.py` come from the public codebooks of waves 3 and 5 and the list of
+derived variables v3.0 (2019); the user guide v5.0 also writes `da3001`. Stage 1 checks every
+name and stops with a list. Also to check in the codebook: education codes of `dpa0300` in
+wave 5 (the extracted text broke at a page after code 5) and whether `exhoch_hh` is the right
+cross-sectional weight for waves 4 and 5. Closed after the first stage-1 run on the SUF.

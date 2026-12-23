@@ -18,7 +18,8 @@ causal result, at least a B journal. Current design discussion:
 ## Where things are
 
 - **Pipeline:** `analysis/`, one pipeline per study phase: `analysis/study_1/pilot/` (student
-  pilot) and `analysis/study_1/main/` (BOP-HH module). Run everything with
+  pilot), `analysis/study_1/main/` (BOP-HH module) and `analysis/study_2_phf/` (observational
+  evidence from the PHF, analysis plan Part 3). Run everything with
   `uv run python analysis/Data_Analysis_Main_File_OPEN_ME_FIRST.py`; it calls each study's
   `run_*.py`.
 - **Pilot raw data:** `analysis/study_1/pilot/1_raw_data/` holds the copy the scripts read,
@@ -34,6 +35,20 @@ causal result, at least a B journal. Current design discussion:
   suf_dir = "C:/path/to/SUF_Version_202602_v01"   # the SUF as received, read only
   work_dir = "C:/path/to/bophh_work"              # holds 1_raw_data/, 2_interim_data_steps/, 3_clean_data/, 7_objects/
   ```
+- **PHF data: never in the project folder either.** The original is the PHF scientific use
+  file (Stata files `PHF_SUF_W1-W5_<file>_wave<n>_v1_0.dta`) as delivered by the Bundesbank.
+  Each author names two folders outside the repository in
+  `analysis/study_2_phf/config_local.py` (gitignored), checked by its `0_shared/setup.py`:
+
+  ```python
+  # analysis/study_2_phf/config_local.py: this laptop only, never committed
+  phf_dir = "C:/path/to/PHF_SUF"     # the PHF SUF as received, read only
+  work_dir = "C:/path/to/phf_work"   # holds 2_interim_data_steps/, 3_clean_data/, 7_objects/
+  ```
+
+  Variable names, waves and thresholds: `analysis/study_2_phf/0_shared/phf_config.py`. A run
+  collects every printed number in `analysis/study_2_phf/5_tables/phf_run_report.txt`, the
+  file an author shares back.
 - **Experiment materials:** questionnaires and survey programming in `programming/pilot_uebung/`
   and `programming/bophh_modul/` (what they produce goes to the raw-data places above).
 - **Literature:** notes as `.md` in `literature/`; PDFs stay out of git.
@@ -48,21 +63,26 @@ causal result, at least a B journal. Current design discussion:
   (`reference/overleaf_conventions.md` § 4).
 - **GitHub:** `ChristianLudwig2025/Flying_paper_Chris_and_Tris` (private).
 
-## ⛔ BOP-HH microdata: never in this repository, never in Claude's context
+## ⛔ BOP-HH and PHF microdata: never in this repository, never in Claude's context
 
 - The SUF usage agreement (`Tristan Paper/Certification_document_BOP-HH_v04.pdf`) forbids
   passing the data to third parties, with a penalty per breach. GitHub and Anthropic are third
-  parties. This holds for the existing waves AND for the data of our own module.
-- Claude never reads, opens, lists or loads anything in `suf_dir` or `work_dir` (on
-  Christian's PC the SUF is `Desktop/SUF_Version_202602_v01`), and never runs a script that
-  reads them: nothing in `analysis/study_1/main/`, not `run_main.py`, and not the main file,
-  which calls `run_main.py`. Claude runs the pilot alone with
-  `uv run python analysis/study_1/pilot/run_pilot.py`. Workflow for the main study: Claude
-  writes the script, an author runs it, only aggregate output (N, means, regression tables)
-  comes back.
+  parties. This holds for the existing waves AND for the data of our own module. The PHF
+  scientific use file is Bundesbank microdata under its own usage agreement: the same rules.
+- Claude never reads, opens, lists or loads anything in `suf_dir`, `phf_dir` or either
+  `work_dir` (on Christian's PC the BOP-HH SUF is `Desktop/SUF_Version_202602_v01`), and never
+  runs a script that reads them: nothing in `analysis/study_1/main/` or
+  `analysis/study_2_phf/` (not `run_main.py`, not `run_phf.py`, no stage), and not the main
+  file, which calls both. Claude runs the pilot alone with
+  `uv run python analysis/study_1/pilot/run_pilot.py`, and the PHF pipeline only through
+  `uv run python analysis/study_2_phf/check_pipeline_synthetic.py`, which runs a copy of it on
+  fake data in a temporary folder and never reads `config_local.py`. Workflow for the main
+  study and the PHF: Claude writes the script, an author runs it, only aggregate output (N,
+  means, regression tables, the run report) comes back.
 - Scripts that read microdata print and save aggregates only, never rows, respondent IDs, or
   single respondents' values (no Min/Max columns).
-- `analysis/study_1/main/0_shared/setup.py` refuses a data folder inside the repository. The
+- `analysis/study_1/main/0_shared/setup.py` and `analysis/study_2_phf/0_shared/setup.py`
+  refuse a data folder inside the repository. The
   `.gitignore` leaves everything out, lets in only hand-written kinds of file, and also blocks
   data formats by name. Do not "simplify" either.
 - **Pilot data (students):** until the authors decide otherwise (`claude/OPEN_ISSUES.md`),

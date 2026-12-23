@@ -22,3 +22,9 @@ proposal due February 2027, pilot in Tristan's tutorial, the earlier evidence wa
 pilot (questionnaire, consent, analysis plan Part 1, power simulation) on branch
 `cl/pilot-entwurf`. Literature notes in `literature/vermoegenswahrnehmung_immobilien.md`: gap
 confirmed, PHF 2017 rank self-assessment found (Bundesbank box verified from the PDF text).
+Later the same day: PHF analysis written (branch `cl/phf-auswertung`): analysis plan Part 3,
+`analysis/study_2_phf/` (five stages, config, guarded setup) and a known-answer check on fake
+data. Found in the public codebooks: besides the decile placement (`dhi0750`), waves 3 and 5
+ask for the household's own euro estimate of its net wealth (`dhi0700`), before the detailed
+balance sheet. The fake-data check showed that decile fixed effects bias the rank-gap
+coefficient, so the plan uses 50 percentile bins (decided before any PHF data were seen).

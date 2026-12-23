@@ -22,11 +22,16 @@ Discussion agenda written and extended, repository restructured on branch
 
 ## What comes next
 
-1. **PHF, observational:** the PHF 2017 asked households to place themselves in the wealth
-   distribution (Bundesbank Monthly Report April 2019, box, verified). Check whether PHF 2021
-   and 2023 repeat it, clarify PHF access at the Bundesbank research data centre (ask Moritz),
-   then test whether the housing share predicts underestimating one's rank. Motivating fact
-   for the proposal, and it stakes the claim. Literature: `literature/vermoegenswahrnehmung_immobilien.md`.
+1. **PHF, observational:** script ready on branch `cl/phf-auswertung`
+   (`analysis/study_2_phf/`, plan Part 3, checked on fake data). The PHF asks for the decile
+   placement (`dhi0750`) AND the own euro estimate of net wealth (`dhi0700`), in waves 3 and 5
+   (codebooks), wave 4 unclear. Next: clarify PHF access at the Bundesbank research data
+   centre (ask Moritz) and the usage agreement's rule for small cells; then an author writes
+   `analysis/study_2_phf/config_local.py`, runs
+   `uv run python analysis/study_2_phf/run_phf.py` and shares
+   `analysis/study_2_phf/5_tables/phf_run_report.txt` (aggregates only). If stage 1 stops with
+   a list of names, fix them in `0_shared/phf_config.py`. Commit the plan before the first
+   real run (it freezes Part 3). Literature: `literature/vermoegenswahrnehmung_immobilien.md`.
 2. **Pilot:** first draft done (branch `cl/pilot-entwurf`): questionnaire and consent in
    `programming/pilot_uebung/`, analysis plan Part 1, power simulation. Needed from Tristan:
    tutorial date(s), number of students, minutes, online or paper and which survey tool,

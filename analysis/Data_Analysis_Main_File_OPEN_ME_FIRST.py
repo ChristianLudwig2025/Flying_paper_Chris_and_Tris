@@ -14,11 +14,14 @@
 #      (CLAUDE.md, "Where things are", says where the original is).
 #   3. Main study: write analysis/study_1/main/config_local.py with your two
 #      folders outside the repository (template in CLAUDE.md). Git leaves it out.
+#      PHF study: the same in analysis/study_2_phf/config_local.py.
 #   4. Run this file, from the project root:
 #        uv run python analysis/Data_Analysis_Main_File_OPEN_ME_FIRST.py
 #
-# The main study reads BOP-HH microdata. Only the authors run it, on their own
-# machines; Claude runs the pilot alone (analysis/study_1/pilot/run_pilot.py).
+# The main study reads BOP-HH microdata, the PHF study PHF microdata. Only the
+# authors run them, on their own machines; Claude runs the pilot alone
+# (analysis/study_1/pilot/run_pilot.py) and the PHF pipeline only on fake data
+# (analysis/study_2_phf/check_pipeline_synthetic.py).
 
 import runpy
 from pathlib import Path
@@ -33,6 +36,7 @@ ANALYSIS = Path(__file__).resolve().parent
 STUDIES = [
     ANALYSIS / "study_1" / "pilot" / "run_pilot.py",  # student pilot (vignettes)
     ANALYSIS / "study_1" / "main" / "run_main.py",    # BOP-HH module (authors' machines only)
+    ANALYSIS / "study_2_phf" / "run_phf.py",          # PHF, observational (authors' machines only)
 ]
 
 for entry_point in STUDIES:
